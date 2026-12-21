@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Padel Sans Filtre</title>
+<meta name="description" content="Joue mieux au padel sans changer de raquette.">
+<meta property="og:title" content="Padel Sans Filtre"><meta property="og:description" content="Joue mieux au padel sans changer de raquette.">
+<meta property="og:image" content="https://padelsansfiltre.github.io/mascotte.jpg"><meta property="og:url" content="https://padelsansfiltre.github.io/">
+<meta name="theme-color" content="#0f3fb5"><link rel="icon" href="mascotte.jpg">
+<style>
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;background:#0a2678 linear-gradient(#1143bd,#08195a) no-repeat;color:#fff;font:17px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:44px 20px 32px}
+main{max-width:440px;margin:auto;text-align:center}
+.m{width:148px;height:148px;border-radius:50%;border:4px solid #e3e01f;display:block;margin:0 auto 18px}
+h1{font-size:33px;line-height:1.1;font-weight:900;letter-spacing:-.5px}
+.s{text-wrap:balance;margin:10px 0 28px;color:#dbe6ff}
+a{display:block;background:#e3e01f;color:#0a1c5c;text-decoration:none;font-weight:800;font-size:18px;padding:15px 18px;border-radius:14px;margin-bottom:12px}
+a small{display:block;font-weight:500;font-size:14px;margin-top:1px}
+a:hover{background:#f2ef45}a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+h2{font-size:18px;margin:30px 0 6px}#materiel p{font-size:14px;color:#dbe6ff;margin-bottom:14px}
+footer{margin-top:28px;font-size:14px;color:#b9caf7}
+</style></head><body><main>
+<img class="m" src="mascotte.jpg" alt="La balle de Padel Sans Filtre, bras croisés">
+<h1>Padel Sans Filtre</h1>
+<p class="s">Joue mieux au padel sans changer de raquette</p>
+<a href="https://www.facebook.com/padelsansfiltre">Facebook<small>Les débats et les quiz</small></a>
+<a href="https://www.instagram.com/padelsansfiltre/">Instagram<small>Les vidéos et les stories</small></a>
+<a href="https://www.youtube.com/@PadelSansFiltre">YouTube<small>Toutes les vidéos courtes</small></a>
+<a href="https://www.tiktok.com/@padelsansfiltre">TikTok<small>Les conseils express</small></a>
+<section id="materiel" hidden><h2>Le matériel</h2><p>Publicité : je touche une commission si tu achètes par ces liens, sans surcoût pour toi.</p></section>
+<footer>À bientôt sur le terrain.</footer>
+</main><script>
+// Liens matériel : ["Nom", "Phrase courte", "https://..."]. La rubrique reste cachée tant que la liste est vide.
+const MATERIEL=[];
+const s=document.getElementById('materiel');
+MATERIEL.forEach(([n,t,u])=>{const a=document.createElement('a'),d=document.createElement('small');a.href=u;a.rel='sponsored nofollow';a.textContent=n;d.textContent=t;a.append(d);s.append(a)});
+s.hidden=!MATERIEL.length;
+</script></body></html>
